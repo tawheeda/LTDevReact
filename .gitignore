@@ -1,0 +1,12 @@
+node_modules
+dist
+build
+.wrangler
+.tanstack
+.lovable
+.tsbuildinfo
+tsconfig.tsbuildinfo
+.env
+.env.local
+.DS_Store
+Thumbs.db
